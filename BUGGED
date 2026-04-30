@@ -1,0 +1,67 @@
+Download the React DevTools for a better development experience: https://react.dev/link/react-devtools react-dom-client.development.js:28004:17
+[PHANTOM] error updating cache Error: Could not establish connection. Receiving end does not exist.
+    Jc moz-extension://1a428a80-976b-4d79-bfe1-9e361dcb4544/contentScript.js:9
+contentScript.js:9:169988
+Error: Could not establish connection. Receiving end does not exist.
+    xc moz-extension://1a428a80-976b-4d79-bfe1-9e361dcb4544/solanaActionsContentScript.js:27
+
+[PHANTOM] error updating cache Error: Could not establish connection. Receiving end does not exist.
+    Jc moz-extension://1a428a80-976b-4d79-bfe1-9e361dcb4544/contentScript.js:9
+contentScript.js:9:169988
+unsupported GPOS table LookupType 8 format 2 50ecd1c1-2de3-4ef2-a9db-1daeeb898f04:924:13
+unsupported GPOS table LookupType 5 format 1 50ecd1c1-2de3-4ef2-a9db-1daeeb898f04:924:13
+unsupported GSUB table LookupType 6 format 2 50ecd1c1-2de3-4ef2-a9db-1daeeb898f04:1012:13
+unsupported GSUB table LookupType 6 format 1 50ecd1c1-2de3-4ef2-a9db-1daeeb898f04:1012:13
+SES_UNCAUGHT_EXCEPTION: Error: Could not load /models/bot-grit.glb: JSON.parse: unexpected character at line 1 column 1 of the JSON data
+    loadingFn events-760a1017.esm.js:1236
+    _onError GLTFLoader.js:82
+    load GLTFLoader.js:108
+    load three.core.js:44303
+lockdown-install.js:1:146171
+[Rust & Runes] Model "bot-grit.glb" not found in /public/models/ — placeholder shown. Drop the GLB to replace it. ModelErrorBoundary.jsx:12:13
+SES_UNCAUGHT_EXCEPTION: Error: Could not load /models/bot-vane.glb: JSON.parse: unexpected character at line 1 column 1 of the JSON data
+    loadingFn events-760a1017.esm.js:1236
+    _onError GLTFLoader.js:82
+    load GLTFLoader.js:108
+    load three.core.js:44303
+lockdown-install.js:1:146171
+[Rust & Runes] Model "bot-vane.glb" not found in /public/models/ — placeholder shown. Drop the GLB to replace it. ModelErrorBoundary.jsx:12:13
+SES_UNCAUGHT_EXCEPTION: Error: Could not load /models/bot-sable.glb: JSON.parse: unexpected character at line 1 column 1 of the JSON data
+    loadingFn events-760a1017.esm.js:1236
+    _onError GLTFLoader.js:82
+    load GLTFLoader.js:108
+    load three.core.js:44303
+lockdown-install.js:1:146171
+[Rust & Runes] Model "bot-sable.glb" not found in /public/models/ — placeholder shown. Drop the GLB to replace it. ModelErrorBoundary.jsx:12:13
+SES_UNCAUGHT_EXCEPTION: Error: Could not load /models/bot-wisp.glb: JSON.parse: unexpected character at line 1 column 1 of the JSON data
+    loadingFn events-760a1017.esm.js:1236
+    _onError GLTFLoader.js:82
+    load GLTFLoader.js:108
+    load three.core.js:44303
+lockdown-install.js:1:146171
+[Rust & Runes] Model "bot-wisp.glb" not found in /public/models/ — placeholder shown. Drop the GLB to replace it. ModelErrorBoundary.jsx:12:13
+SES_UNCAUGHT_EXCEPTION: Error: Could not load /models/relic-potion.glb: JSON.parse: unexpected character at line 1 column 1 of the JSON data
+    loadingFn events-760a1017.esm.js:1236
+    _onError GLTFLoader.js:82
+    load GLTFLoader.js:108
+    load three.core.js:44303
+lockdown-install.js:1:146171
+[Rust & Runes] Model "relic-potion.glb" not found in /public/models/ — placeholder shown. Drop the GLB to replace it. ModelErrorBoundary.jsx:12:13
+SES_UNCAUGHT_EXCEPTION: Error: Could not load /models/forge-cauldron.glb: JSON.parse: unexpected character at line 1 column 1 of the JSON data
+    loadingFn events-760a1017.esm.js:1236
+    _onError GLTFLoader.js:82
+    load GLTFLoader.js:108
+    load three.core.js:44303
+lockdown-install.js:1:146171
+[Rust & Runes] Model "forge-cauldron.glb + forge-scrap.glb" not found in /public/models/ — placeholder shown. Drop the GLB to replace it. ModelErrorBoundary.jsx:12:13
+WebGL warning: texSubImage: Alpha-premult and y-flip are deprecated for non-DOM-Element uploads.
+WebGL warning: drawElementsInstanced: Depth texture comparison requests (e.g. `LINEAR`) Filtering, but behavior is implementation-defined, and so on some systems will sometimes behave as `NEAREST`. (warns once)
+WebGL warning: texSubImage: Alpha-premult and y-flip are deprecated for non-DOM-Element uploads.
+unsupported GPOS table LookupType 8 format 2 50ecd1c1-2de3-4ef2-a9db-1daeeb898f04:924:13
+unsupported GPOS table LookupType 5 format 1 50ecd1c1-2de3-4ef2-a9db-1daeeb898f04:924:13
+unsupported GSUB table LookupType 6 format 2 50ecd1c1-2de3-4ef2-a9db-1daeeb898f04:1012:13
+unsupported GSUB table LookupType 6 format 1 50ecd1c1-2de3-4ef2-a9db-1daeeb898f04:1012:13
+This site appears to use a scroll-linked positioning effect. This may not work well with asynchronous panning; see https://firefox-source-docs.mozilla.org/performance/scroll-linked_effects.html for further details and to join the discussion on related tools and features! localhost:5173
+
+​
+

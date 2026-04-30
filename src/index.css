@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-void:        #080503;
+  --sand-dark:      #2A1A0A;
+  --sand-mid:       #8B6914;
+  --amber:          #D4821A;
+  --amber-hot:      #FFB347;
+  --crimson-deep:   #5C0A0A;
+  --crimson-blood:  #8B1A1A;
+  --bone:           #E8D5A3;
+  --rust:           #6B3A2A;
+  --rune-core:      #FF6B1A;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--bg-void);
+  color: var(--bone);
+  font-family: 'Cinzel', serif;
+  scroll-behavior: auto; /* Lenis handles this */
+}
+
+body {
+  overflow-x: hidden;
+  background: var(--bg-void);
+}
+
+#root {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Lore quote style */
+.lore-text {
+  font-family: 'IM Fell English SC', serif;
+  font-style: italic;
+  color: var(--bone);
+  opacity: 0.75;
+}
+
+/* Amber glow button base */
+.btn-rune {
+  background: #1A0A02;
+  border: 1.5px solid rgba(212, 130, 26, 0.6);
+  color: var(--bone);
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.15em;
+  transition: box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.btn-rune:hover {
+  border-color: var(--amber);
+  box-shadow: 0 0 18px rgba(139, 26, 26, 0.6), 0 0 6px rgba(212, 130, 26, 0.4);
+}
+
+/* Amber border utility */
+.border-amber-rune {
+  border: 1px solid rgba(212, 130, 26, 0.3);
+}
